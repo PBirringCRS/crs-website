@@ -1,222 +1,62 @@
-# Copper Ridge Security Website
+# Copper Ridge Security website
 
-Professional static website for Copper Ridge Security LLC - Federal cybersecurity contractor specializing in RMF/ATO, CMMC, and compliance services.
+A complete static redesign for the existing `PBirringCRS/crs-website` repository and Azure Static Web Apps setup. No build system, backend, form account, or third-party JavaScript is required.
 
-## 📁 File Structure
+## Upload the redesign
 
-```
-copper-ridge-website/
-├── index.html                          # Home page
-├── about/
-│   └── index.html                     # About page
-├── services/
-│   └── index.html                     # Services page
-├── past-performance/
-│   └── index.html                     # Past performance page
-├── contact/
-│   └── index.html                     # Contact page
-└── assets/
-    ├── styles.css                     # Main stylesheet
-    └── Capability-Statement.pdf       # Upload your PDF here
-```
+1. Download a backup of the current repository using **Code > Download ZIP** in GitHub.
+2. Extract `Copper_Ridge_Website_Redesign.zip` on your computer.
+3. Open [your existing repository](https://github.com/PBirringCRS/crs-website) and select **Add file > Upload files**.
+4. Drag the extracted files and folders into GitHub. The top-level `index.html`, `assets`, `services`, `fractional-ciso`, and other folders must appear at the repository root. Do not upload the ZIP itself or a surrounding folder.
+5. Commit the files to the branch you want to deploy. Your existing workflows run on `main`.
+6. Open **Actions** and verify that the Azure deployment succeeds, then visit the live website and test its navigation, contact links, and capability download.
 
-## 🚀 Deployment to Azure Static Web Apps
+The upload ZIP omits `.github`, so it does not replace the deployment workflows or deployment-secret references already in the repository. Existing files not included in an upload are not deleted. No deployment credentials are included in this package.
 
-### Prerequisites
-- GitHub account
-- Azure subscription
-- Azure CLI (optional, can use Azure Portal)
+A red workflow status already appeared in the supplied repository screenshot. This redesign does not establish whether your existing Azure deployment credentials are valid. If deployment fails after upload, read the failing job in Actions before changing credentials or deleting workflows.
 
-### Step 1: Create GitHub Repository
+## Review before uploading
 
-1. Create a new repository on GitHub (e.g., `copper-ridge-security-website`)
-2. Upload all website files to the repository maintaining the folder structure above
+Open the separate `Copper_Ridge_Redesign_Preview.html` file in a browser to review all pages offline. It contains the design, interactions, artwork, and capability download in one file. Its narrow preview option shows the responsive layout.
 
-### Step 2: Deploy to Azure Static Web Apps
+To run the actual site files locally, serve this directory with a static HTTP server. For example, from this directory run `python -m http.server 8000`, then open `http://localhost:8000/`. Opening `index.html` directly is not a supported preview because the production site uses paths relative to the domain root.
 
-#### Option A: Using Azure Portal (Easiest)
+## Pages
 
-1. Go to [Azure Portal](https://portal.azure.com)
-2. Click "Create a resource" → Search for "Static Web Apps"
-3. Click "Create"
-4. Fill in the details:
-   - **Subscription**: Select your Azure subscription
-   - **Resource Group**: Create new or select existing
-   - **Name**: `copper-ridge-security` (or your preferred name)
-   - **Plan type**: Select "Free" for development or "Standard" for production
-   - **Region**: Choose closest to your target audience
-   - **Source**: Select "GitHub"
-5. Authorize GitHub and select:
-   - **Organization**: Your GitHub username/org
-   - **Repository**: Your repository name
-   - **Branch**: `main` or `master`
-6. Build Details:
-   - **Build Presets**: Select "Custom"
-   - **App location**: `/` (root directory)
-   - **Api location**: Leave blank
-   - **Output location**: Leave blank
-7. Click "Review + create" → "Create"
+- `/`: Home and interactive service selector.
+- `/fractional-ciso/`: Fractional and virtual CISO, engagement options, and FAQs.
+- `/services/`: Leadership, compliance readiness, implementation, federal programs, and resilience.
+- `/past-performance/`: Our approach, using the existing URL so old links still work. Engagement examples are explicitly illustrative.
+- `/about/`: Founder, approach, company information, and core NAICS.
+- `/contact/`: Direct email, copy-email action, phone, and subject-specific email links.
+- `/privacy/`: Plain-language website and contact privacy information.
+- `/404.html`: Custom not-found page.
+- `/assets/Capability-Statement.pdf`: Updated one-page capability statement.
 
-#### Option B: Using Azure CLI
+## Contact behavior
 
-```bash
-# Login to Azure
-az login
+Contact address: `info@copperridgesecurity.com`.
+Phone retained from the existing site: `443-814-5017`.
 
-# Create resource group
-az group create --name copper-ridge-rg --location eastus
+Email actions open the visitor's configured email application. They do not send a message automatically. The copy action copies the public email address. If clipboard access is unavailable, it selects the address and explains how to copy it. There is no contact form, data submission endpoint, analytics script, or external font dependency.
 
-# Create static web app (replace with your GitHub details)
-az staticwebapp create \
-  --name copper-ridge-security \
-  --resource-group copper-ridge-rg \
-  --source https://github.com/YOUR-USERNAME/YOUR-REPO \
-  --location eastus \
-  --branch main \
-  --app-location "/" \
-  --login-with-github
-```
+Some CISO and teaming links carry an `interest` query parameter. The contact page uses an allowlist to select a relevant email subject. Unrecognized values are ignored.
 
-### Step 3: Upload Capability Statement PDF
+## Editing
 
-1. After deployment, go to your repository
-2. Navigate to `assets/` folder
-3. Upload your `Capability-Statement.pdf` file
-4. Commit the change
-5. Azure will automatically redeploy with the PDF
+- Content: edit each page's `index.html`.
+- Shared styling: `assets/styles.css`.
+- Navigation, reveal effects, service tabs, and clipboard behavior: `assets/site.js`.
+- Brand artwork: `assets/ridge-sculpture.svg` and `assets/favicon.svg`.
+- Search metadata: each page's title, description, canonical URL, and structured data, plus `sitemap.xml` and `robots.txt`.
+- Deployment routing: `staticwebapp.config.json`.
 
-### Step 4: Configure Custom Domain (Optional)
+The stylesheet and script URLs include a version query. Update that value when revising those assets. Capability links are also versioned to avoid reusing an older cached PDF.
 
-1. In Azure Portal, go to your Static Web App
-2. Click "Custom domains" in the left menu
-3. Click "Add"
-4. Enter your custom domain (e.g., `www.copperridgesecurity.com`)
-5. Follow instructions to add DNS records with your domain provider
-6. Wait for DNS propagation (can take up to 48 hours)
+The package does not publish unverified clearance, staffing, client, performance-statistic, UEI, CAGE, or certification claims. Add contracting identifiers or named client examples only after confirming the current facts and permission to publish.
 
-## 📝 Customization Guide
+## Design and accessibility
 
-### Adding Microsoft Forms Contact Form
+The site uses a white and graphite palette with copper accents, generous spacing, system typography, and original vector artwork. It does not use Apple's assets, logos, or proprietary fonts. Mobile navigation, keyboard-operated service tabs, visible focus indicators, skip links, native FAQ disclosures, and reduced-motion support are included.
 
-1. Go to [forms.microsoft.com](https://forms.office.com)
-2. Create a new form with your desired fields
-3. Click "Share" → "Embed"
-4. Copy the iframe embed code
-5. Open `contact/index.html`
-6. Find the comment section that says "PASTE YOUR MICROSOFT FORMS EMBED CODE HERE"
-7. Replace the placeholder div with your iframe code
-8. Commit and push changes
-
-Example iframe format:
-```html
-<iframe 
-    width="100%" 
-    height="600px" 
-    src="https://forms.office.com/Pages/ResponsePage.aspx?id=YOUR_FORM_ID" 
-    frameborder="0" 
-    style="border: none; max-width:100%; max-height:100vh" 
-    allowfullscreen>
-</iframe>
-```
-
-### Updating Business Information
-
-Update the following placeholders once you receive them:
-
-1. **UEI Number**: Search for "Pending SAM.gov registration" and replace with actual UEI
-2. **CAGE Code**: Search for "Pending SAM.gov registration" and replace with actual CAGE
-3. Add any additional NAICS codes or certifications as needed
-
-### Adding Logo Images
-
-The site currently uses text-based branding. To add your logo:
-
-1. Upload logo images to `assets/` folder:
-   - `logo-primary.png` (for header)
-   - `logo-footer.png` (for footer, if different)
-2. Update the header logo in each HTML file:
-
-Replace:
-```html
-<a href="/" class="site-logo">
-    <span>COPPER RIDGE SECURITY</span>
-</a>
-```
-
-With:
-```html
-<a href="/" class="site-logo">
-    <img src="/assets/logo-primary.png" alt="Copper Ridge Security" height="40">
-</a>
-```
-
-### Customizing Colors
-
-The brand colors are defined in `assets/styles.css` at the top:
-
-```css
-:root {
-    --navy-primary: #1E3A52;
-    --copper-accent: #C28C70;
-    /* Modify these values to change the color scheme */
-}
-```
-
-## 🔒 Security Considerations
-
-- No JavaScript required (reduces attack surface)
-- All forms handled via Microsoft Forms (no backend needed)
-- Static files only (no server-side processing)
-- HTTPS automatically enabled via Azure Static Web Apps
-- Content Security Policy can be added via `staticwebapp.config.json`
-
-## 📱 Responsive Design
-
-The site is fully responsive and tested on:
-- Desktop (1920px+)
-- Laptop (1024px - 1919px)
-- Tablet (768px - 1023px)
-- Mobile (320px - 767px)
-
-## ♿ Accessibility Features
-
-- Semantic HTML structure
-- Proper heading hierarchy (h1 → h6)
-- Skip to main content link
-- High contrast text (WCAG AA compliant)
-- Focus visible states on all interactive elements
-- Alt text placeholders for images
-- Keyboard navigation support
-
-## 📊 Analytics (Optional)
-
-To add Google Analytics or other tracking:
-
-1. Get your tracking code
-2. Add to the `<head>` section of each HTML file before closing `</head>` tag
-3. Commit and redeploy
-
-## 🆘 Support
-
-For questions about deployment or customization:
-- Azure Static Web Apps docs: https://docs.microsoft.com/azure/static-web-apps/
-- GitHub Pages alternative: https://pages.github.com/
-
-## 📄 License
-
-© 2026 Copper Ridge Security LLC. All rights reserved.
-
----
-
-## Quick Deploy Checklist
-
-- [ ] Create GitHub repository
-- [ ] Upload all website files
-- [ ] Create Azure Static Web App
-- [ ] Connect to GitHub repository
-- [ ] Upload Capability Statement PDF
-- [ ] Configure Microsoft Forms (optional)
-- [ ] Update UEI/CAGE when available
-- [ ] Test on mobile and desktop
-- [ ] Configure custom domain (optional)
-- [ ] Add analytics tracking (optional)
+Hosting headers and the custom 404 response are defined for Azure Static Web Apps. The upload package is intended for the existing root-domain Azure deployment. It has not been converted to GitHub Pages subdirectory hosting.
