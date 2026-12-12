@@ -1,6 +1,21 @@
 {
   "routes": [
     {
+      "route": "/past-performance",
+      "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
+      "route": "/past-performance/",
+      "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
+      "route": "/past-performance/*",
+      "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
       "route": "/assets/*",
       "headers": {
         "cache-control": "public, max-age=3600"
