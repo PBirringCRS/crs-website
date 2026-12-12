@@ -6,11 +6,6 @@
       "statusCode": 301
     },
     {
-      "route": "/past-performance/",
-      "redirect": "/approach/",
-      "statusCode": 301
-    },
-    {
       "route": "/past-performance/*",
       "redirect": "/approach/",
       "statusCode": 301
