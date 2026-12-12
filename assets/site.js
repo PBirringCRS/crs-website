@@ -44,21 +44,21 @@
   const choices = {
     leadership: {
       label: 'MAKE THE NEXT DECISION WITH CONFIDENCE', lines: ['Build a program.', 'Give it direction.'],
-      copy: 'Turn competing security demands into a roadmap your team can deliver. Get ongoing CISO guidance or focused support through a transition.',
+      copy: 'Turn competing security demands into a roadmap your team can carry out. Get ongoing CISO guidance or focused support through a transition.',
       items: ['Security strategy & a prioritized roadmap', 'Risk ownership & governance', 'Executive & board reporting', 'Budget, vendors & team priorities'],
       href: '/fractional-ciso/', link: 'Explore leadership support'
     },
     readiness: {
-      label: 'CONNECT REQUIREMENTS TO THE WORK', lines: ['Know the gaps.', 'Prepare with a plan.'],
-      copy: 'Bring your assessment scope, implementation work, and evidence together. Build a practical path toward CMMC, NIST, or federal authorization readiness.',
-      items: ['Environment scope & gap assessment', 'System security plans & procedures', 'Prioritized remediation & ownership', 'Evidence organization & readiness review'],
+      label: 'CONNECT REQUIREMENTS TO A PLAN', lines: ['Know the gaps.', 'Prepare with a plan.'],
+      copy: 'Bring scope, ownership, and evidence into one advisory plan. Build a practical path toward SOC 2, ISO 27001, HIPAA Security Rule, or an enterprise security review.',
+      items: ['Scope, gap review & a prioritized plan', 'Policies, procedures & evidence guidance', 'Ownership your team can carry', 'Readiness review before the assessor'],
       href: '/services/#compliance', link: 'Explore readiness support'
     },
-    implementation: {
-      label: 'TURN YOUR TOOLS INTO A WORKING CAPABILITY', lines: ['Close the gaps.', 'Make controls work.'],
-      copy: 'Connect identity, endpoints, monitoring, and vulnerabilities to a repeatable operating process. Give your team clear configurations, workflows, and handoffs.',
-      items: ['Entra ID, Defender & Intune configuration', 'SIEM use cases & detection tuning', 'Vulnerability management workflows', 'Response playbooks & operating procedures'],
-      href: '/services/#implementation', link: 'Explore implementation support'
+    orchestration: {
+      label: 'WE HAVE THE TOOLS. WE NEED THEM TO WORK.', lines: ['Align the program.', 'Name the owners.'],
+      copy: 'Advisory orchestration for the stack you already have. We help your team and providers agree on priorities, ownership, and how the tools should fit. They implement and operate.',
+      items: ['Security program operating model', 'Tool and provider alignment', 'Prioritized work for your team', 'Oversight, reporting & decision support'],
+      href: '/services/#orchestration', link: 'Explore program orchestration'
     }
   };
   const tabs = [...document.querySelectorAll('[data-fit]')];
@@ -95,7 +95,15 @@
   });
   const email = 'info@copperridgesecurity.com';
   const interest = new URLSearchParams(window.location.search).get('interest');
-  const subjects = { vciso: 'Fractional / vCISO inquiry', program: 'Security program development inquiry', interim: 'Interim CISO leadership inquiry', teaming: 'Teaming opportunity' };
+  const subjects = {
+    vciso: 'Fractional / vCISO inquiry',
+    program: 'Security program advisory inquiry',
+    interim: 'Interim CISO leadership inquiry',
+    readiness: 'SOC 2 / ISO 27001 / HIPAA readiness inquiry',
+    review: 'Enterprise security review inquiry',
+    ai: 'AI security governance inquiry',
+    federal: 'Federal advisory inquiry'
+  };
   if (subjects[interest]) document.querySelectorAll('[data-contact-email]').forEach(el => {
     el.href = `mailto:${email}?subject=${encodeURIComponent(subjects[interest])}`;
   });

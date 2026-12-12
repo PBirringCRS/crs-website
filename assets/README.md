@@ -7,6 +7,6 @@ All runtime assets are self-hosted:
 - `ridge-sculpture.svg`: original decorative copper ridge artwork.
 - `favicon.svg`: vector site icon.
 - `social-card.png`: social sharing graphic.
-- `Capability-Statement.pdf`: one-page service overview aligned to this redesign.
+- `Capability-Statement.pdf`: one-page advisory capability statement for SaaS, AI, healthcare, and commercial fractional CISO work.
 
 No external fonts, analytics SDKs, image services, or script libraries are loaded.
