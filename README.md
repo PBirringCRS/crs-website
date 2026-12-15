@@ -26,6 +26,7 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 - `/privacy/`: Website and contact privacy, including the same no-PHI notice.
 - `/404.html`: Not-found page. `noindex`, and no canonical URL.
 - `/assets/Capability-Statement.pdf`: One-page capability statement in the same advisory, commercial-first language.
+- `/assets/Capability-Statement-Federal.pdf`: One-page capability statement for primes and public-sector buyers, linked from `/federal/`.
 
 `/past-performance` and `/past-performance/*` redirect to `/approach/` with HTTP 301 in `staticwebapp.config.json`.
 
