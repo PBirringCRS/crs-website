@@ -33,6 +33,36 @@
       "statusCode": 301
     },
     {
+      "route": "/services/external-exposure-snapshot",
+      "redirect": "/services/external-exposure-snapshot/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/external-exposure-snapshot/index.html",
+      "redirect": "/services/external-exposure-snapshot/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/external-pen-test",
+      "redirect": "/services/external-pen-test/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/external-pen-test/index.html",
+      "redirect": "/services/external-pen-test/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/cloud-m365-review",
+      "redirect": "/services/cloud-m365-review/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/cloud-m365-review/index.html",
+      "redirect": "/services/cloud-m365-review/",
+      "statusCode": 301
+    },
+    {
       "route": "/fractional-ciso",
       "redirect": "/fractional-ciso/",
       "statusCode": 301

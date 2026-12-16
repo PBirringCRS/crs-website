@@ -17,7 +17,10 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 ## Pages
 
 - `/`: Home. Fractional and vCISO advisory for SaaS, AI, and healthcare, with an interactive next-step selector.
-- `/services/`: Leadership, SOC 2 / ISO 27001 / HIPAA readiness, enterprise security reviews, AI security governance (`#ai-governance`), security program orchestration (`#orchestration`, with `#implementation` kept as an alias), resilience, and a short federal teaser.
+- `/services/`: Leadership, SOC 2 / ISO 27001 / HIPAA readiness, enterprise security reviews, AI security governance (`#ai-governance`), security program orchestration (`#orchestration`, with `#implementation` kept as an alias), resilience, and a short federal teaser. Vulnerability program guidance links to the External Exposure Snapshot and External Pen Test. Architecture and data protection links to the Cloud & M365 Review.
+- `/services/external-exposure-snapshot/`: External Exposure Snapshot. Discovery only, for the domains and public IP addresses listed in the signed authorization. The Snapshot does not exploit vulnerabilities.
+- `/services/external-pen-test/`: Supervised external penetration testing, only under the client’s signed authorization. Pricing is scoped per engagement.
+- `/services/cloud-m365-review/`: Read-only Cloud & M365 configuration review. No changes are made.
 - `/fractional-ciso/`: Who we work with, use cases, engagement options, and advisory-only FAQs. Pricing is scoped to the engagement.
 - `/approach/`: How an advisory engagement runs, with commercial scenarios. Replaces `/past-performance/`.
 - `/federal/`: CMMC, NIST SP 800-171, RMF / ATO, FedRAMP, ISSO/ISSM, and contract or teaming advisory. Linked from the footer and from teasers, not the top navigation.
@@ -29,7 +32,7 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 
 `/past-performance` and `/past-performance/*` redirect to `/approach/` with HTTP 301 in `staticwebapp.config.json`.
 
-Google Search Console verification is the file `googled74ca6e40d91a087.html` at the site root. Its route in `staticwebapp.config.json` sets headers only. It does not redirect or rewrite the file, so `https://copperridgesecurity.com/googled74ca6e40d91a087.html` is served as that file. `trailingSlash` is omitted on purpose: Azure Static Web Apps `auto` mode redirects every `.html` request to an extensionless path, which would hide the verification file. Directory pages still redirect to their trailing-slash URLs with explicit 301 routes, and `/index.html` redirects to `/`.
+Google Search Console verification is the file `googled74ca6e40d91a087.html` at the site root. Its route in `staticwebapp.config.json` sets headers only. It does not redirect or rewrite the file, so `https://copperridgesecurity.com/googled74ca6e40d91a087.html` is served as that file. `trailingSlash` is omitted on purpose: Azure Static Web Apps `auto` mode redirects every `.html` request to an extensionless path, which would hide the verification file. Directory pages still redirect to their trailing-slash URLs with explicit 301 routes, and `/index.html` redirects to `/`. The same pattern covers `/services/external-exposure-snapshot`, `/services/external-pen-test`, and `/services/cloud-m365-review`. The verification-file route is unchanged.
 
 ## Contact behavior
 
