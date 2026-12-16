@@ -1,6 +1,13 @@
 {
   "routes": [
     {
+      "route": "/googled74ca6e40d91a087.html",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "public, max-age=3600"
+      }
+    },
+    {
       "route": "/past-performance",
       "redirect": "/approach/",
       "statusCode": 301
@@ -8,6 +15,81 @@
     {
       "route": "/past-performance/*",
       "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
+      "route": "/index.html",
+      "redirect": "/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services",
+      "redirect": "/services/",
+      "statusCode": 301
+    },
+    {
+      "route": "/services/index.html",
+      "redirect": "/services/",
+      "statusCode": 301
+    },
+    {
+      "route": "/fractional-ciso",
+      "redirect": "/fractional-ciso/",
+      "statusCode": 301
+    },
+    {
+      "route": "/fractional-ciso/index.html",
+      "redirect": "/fractional-ciso/",
+      "statusCode": 301
+    },
+    {
+      "route": "/approach",
+      "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
+      "route": "/approach/index.html",
+      "redirect": "/approach/",
+      "statusCode": 301
+    },
+    {
+      "route": "/federal",
+      "redirect": "/federal/",
+      "statusCode": 301
+    },
+    {
+      "route": "/federal/index.html",
+      "redirect": "/federal/",
+      "statusCode": 301
+    },
+    {
+      "route": "/about",
+      "redirect": "/about/",
+      "statusCode": 301
+    },
+    {
+      "route": "/about/index.html",
+      "redirect": "/about/",
+      "statusCode": 301
+    },
+    {
+      "route": "/contact",
+      "redirect": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "route": "/contact/index.html",
+      "redirect": "/contact/",
+      "statusCode": 301
+    },
+    {
+      "route": "/privacy",
+      "redirect": "/privacy/",
+      "statusCode": 301
+    },
+    {
+      "route": "/privacy/index.html",
+      "redirect": "/privacy/",
       "statusCode": 301
     },
     {
@@ -25,6 +107,5 @@
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin"
-  },
-  "trailingSlash": "auto"
+  }
 }

@@ -29,6 +29,8 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 
 `/past-performance` and `/past-performance/*` redirect to `/approach/` with HTTP 301 in `staticwebapp.config.json`.
 
+Google Search Console verification is the file `googled74ca6e40d91a087.html` at the site root. Its route in `staticwebapp.config.json` sets headers only. It does not redirect or rewrite the file, so `https://copperridgesecurity.com/googled74ca6e40d91a087.html` is served as that file. `trailingSlash` is omitted on purpose: Azure Static Web Apps `auto` mode redirects every `.html` request to an extensionless path, which would hide the verification file. Directory pages still redirect to their trailing-slash URLs with explicit 301 routes, and `/index.html` redirects to `/`.
+
 ## Contact behavior
 
 Address: `info@copperridgesecurity.com`.
@@ -44,7 +46,7 @@ Some links carry an `interest` query parameter. The contact page uses an allowli
 - Shared styling: `assets/styles.css`.
 - Navigation, reveal effects, service tabs, and clipboard behavior: `assets/site.js`.
 - Brand artwork: `assets/ridge-sculpture.svg` and `assets/favicon.svg`.
-- Search metadata: each page’s title, description, canonical URL, and structured data, plus `sitemap.xml` and `robots.txt`.
+- Search metadata: each page’s title, description, canonical URL, Open Graph and Twitter cards, and structured data, plus `sitemap.xml`, `robots.txt`, and the Google Search Console file `googled74ca6e40d91a087.html`.
 - Deployment routing and the `/past-performance/` redirect: `staticwebapp.config.json`.
 
 Stylesheet, script, and capability-statement URLs include a version query. Update that value when those files change.
