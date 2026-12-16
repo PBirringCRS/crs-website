@@ -8,5 +8,6 @@ All runtime assets are self-hosted:
 - `favicon.svg`: vector site icon.
 - `social-card.png`: social sharing graphic.
 - `Capability-Statement.pdf`: one-page advisory capability statement for SaaS, AI, healthcare, and commercial fractional CISO work.
+- `Capability-Statement-Federal.pdf`: one-page capability statement for primes and public-sector buyers.
 
 No external fonts, analytics SDKs, image services, or script libraries are loaded.
