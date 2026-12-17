@@ -27,13 +27,14 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 - `/about/`: Founder and firm. Pete Birring’s current role is described only as CISO for U.S. operations at a global technology company.
 - `/contact/`: Mailto and copy-email. No form and no booking embed. Do not send PHI or other sensitive data.
 - `/privacy/`: Website and contact privacy, including the same no-PHI notice.
+- `/llms.txt`: Plain-Markdown directory for AI search and LLM crawlers. A file at the site root, not an HTML page. It summarizes the firm, services, geography, exclusions, public contact details, and canonical page links.
 - `/404.html`: Not-found page. `noindex`, and no canonical URL.
 - `/assets/Capability-Statement.pdf`: One-page capability statement in the same advisory, commercial-first language.
 - `/assets/Capability-Statement-Federal.pdf`: One-page capability statement for primes and public-sector buyers, linked from `/federal/`.
 
 `/past-performance` and `/past-performance/*` redirect to `/approach/` with HTTP 301 in `staticwebapp.config.json`.
 
-Google Search Console verification is the file `googled74ca6e40d91a087.html` at the site root. Its route in `staticwebapp.config.json` sets headers only. It does not redirect or rewrite the file, so `https://copperridgesecurity.com/googled74ca6e40d91a087.html` is served as that file. `trailingSlash` is omitted on purpose: Azure Static Web Apps `auto` mode redirects every `.html` request to an extensionless path, which would hide the verification file. Directory pages still redirect to their trailing-slash URLs with explicit 301 routes, and `/index.html` redirects to `/`. The same pattern covers `/services/external-exposure-snapshot`, `/services/external-pen-test`, and `/services/cloud-m365-review`. The verification-file route is unchanged.
+Google Search Console verification is the file `googled74ca6e40d91a087.html` at the site root. Its route in `staticwebapp.config.json` sets headers only. It does not redirect or rewrite the file, so `https://copperridgesecurity.com/googled74ca6e40d91a087.html` is served as that file. `trailingSlash` is omitted on purpose: Azure Static Web Apps `auto` mode redirects every `.html` request to an extensionless path, which would hide the verification file. Directory pages still redirect to their trailing-slash URLs with explicit 301 routes, and `/index.html` redirects to `/`. The same pattern covers `/services/external-exposure-snapshot`, `/services/external-pen-test`, and `/services/cloud-m365-review`. The verification-file route is unchanged. `/llms.txt` uses the same pattern: headers only, with `content-type: text/plain; charset=utf-8`. That route does not redirect or rewrite the file.
 
 ## Contact behavior
 
@@ -50,7 +51,7 @@ Some links carry an `interest` query parameter. The contact page uses an allowli
 - Shared styling: `assets/styles.css`.
 - Navigation, reveal effects, service tabs, and clipboard behavior: `assets/site.js`.
 - Brand artwork: `assets/ridge-sculpture.svg` and `assets/favicon.svg`.
-- Search metadata: each page’s title, description, canonical URL, Open Graph and Twitter cards, and structured data, plus `sitemap.xml`, `robots.txt`, and the Google Search Console file `googled74ca6e40d91a087.html`.
+- Search metadata: each page’s title, description, canonical URL, Open Graph and Twitter cards, and structured data, plus `sitemap.xml`, `robots.txt`, `llms.txt`, and the Google Search Console file `googled74ca6e40d91a087.html`.
 - Deployment routing and the `/past-performance/` redirect: `staticwebapp.config.json`.
 
 Stylesheet, script, and capability-statement URLs include a version query. Update that value when those files change.

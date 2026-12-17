@@ -1,0 +1,65 @@
+# Copper Ridge Security, L.L.C.
+
+> Adaptive Security for the AI Era. Copper Ridge Security (CRS) is a fractional cybersecurity advisory firm based in Laurel, Maryland. It serves Maryland, the DMV (Washington, DC, Maryland, and Virginia), and remote clients across the United States.
+
+Copper Ridge Security, L.L.C. advises mid-market organizations, B2B SaaS companies, healthcare organizations, and state and local government teams. Engagements are advisory. The client's team and providers implement and operate. Pricing is scoped per engagement. CRS does not publish dollar prices.
+
+## Core services
+
+- [Fractional CISO](https://copperridgesecurity.com/fractional-ciso/): Part-time and remote executive security leadership. Strategy, risk and governance, readiness advisory, and executive reporting. The client's team and providers implement and operate.
+- [External Exposure Snapshot](https://copperridgesecurity.com/services/external-exposure-snapshot/): Discovery only, for the domains and public IP addresses listed in a signed Authorization to Test. Vulnerabilities are not exploited. Plain-English findings report and a readout.
+- [External Penetration Testing](https://copperridgesecurity.com/services/external-pen-test/): Supervised external penetration testing, performed only under written client authorization. A CRS human tester directs, reviews, and controls the work. There is no autonomous testing.
+- [Cloud & M365 Security Review](https://copperridgesecurity.com/services/cloud-m365-review/): Read-only review of cloud and Microsoft 365 configuration against recognized benchmarks. CRS makes no changes.
+- [AI Tools & Agents Readiness](https://copperridgesecurity.com/services/#ai-governance): Readiness advisory when AI tools or agents show up in the product, the workflow, or the data. Policy, risk criteria, and oversight. The services page publishes this as AI security governance. Certification decisions remain with the assessment body.
+
+## Ideal clients and geography
+
+- Based in Laurel, Maryland.
+- Serves Maryland and the DMV (Washington, DC, Maryland, and Virginia) in person when it helps. U.S. remote work is the default.
+- Ideal clients include mid-market organizations, B2B SaaS companies, and state and local government teams. Healthcare organizations are also in scope when that work applies.
+
+## Out of scope
+
+CRS does not provide:
+
+- 24/7 SOC
+- MDR (managed detection and response)
+- 24/7 monitoring
+- Managed IT
+- Formal certification
+
+Readiness work is advisory only. Certification and authorization decisions remain with the relevant assessment and authorizing bodies. External penetration testing is supervised and is performed only under written client authorization.
+
+## Pricing
+
+Pricing is scoped per engagement. CRS does not quote dollar prices. A conversation is how scope, cadence, and duration are defined.
+
+## Contact
+
+Public business contact published on the website:
+
+- Email: info@copperridgesecurity.com
+- Phone: 443-814-5017
+- Company LinkedIn: https://www.linkedin.com/company/crsecurity/
+- Contact page: https://copperridgesecurity.com/contact/
+
+Do not send protected health information, credentials, or incident artifacts by email or voicemail. The first message should stay high level.
+
+## Canonical pages
+
+- [Home](https://copperridgesecurity.com/): Adaptive Security for the AI Era. Fractional and virtual CISO advisory for SaaS, AI, and healthcare.
+- [Services](https://copperridgesecurity.com/services/): Leadership, readiness (SOC 2, ISO 27001, HIPAA Security Rule), AI security governance, program orchestration, and resilience. Advisory only.
+- [External Exposure Snapshot](https://copperridgesecurity.com/services/external-exposure-snapshot/): Discovery-only external footprint review.
+- [External Pen Test](https://copperridgesecurity.com/services/external-pen-test/): Supervised external penetration testing under written authorization.
+- [Cloud & M365 Review](https://copperridgesecurity.com/services/cloud-m365-review/): Read-only cloud and Microsoft 365 configuration review.
+- [Fractional CISO](https://copperridgesecurity.com/fractional-ciso/): Fractional and virtual CISO advisory, engagement options, and buyer questions.
+- [Our approach](https://copperridgesecurity.com/approach/): How an advisory engagement runs.
+- [Federal advisory](https://copperridgesecurity.com/federal/): CMMC, NIST SP 800-171, RMF, and FedRAMP readiness advisory. Assessors and authorizing officials decide.
+- [About](https://copperridgesecurity.com/about/): Founder Pete Birring and the firm. Based in Maryland, in the Washington, DC metro area.
+- [Contact](https://copperridgesecurity.com/contact/): Email info@copperridgesecurity.com and phone 443-814-5017.
+- [Privacy](https://copperridgesecurity.com/privacy/): Website and contact privacy. Do not send sensitive data.
+
+## Documents
+
+- [Capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement.pdf): Commercial advisory capability statement.
+- [Federal capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement-Federal.pdf): Capability statement for primes and public-sector buyers.
