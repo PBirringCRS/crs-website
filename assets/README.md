@@ -7,7 +7,7 @@ All runtime assets are self-hosted:
 - `ridge-sculpture.svg`: original decorative copper ridge artwork.
 - `favicon.svg`: vector site icon.
 - `social-card.png`: social sharing graphic.
-- `Capability-Statement.pdf`: one-page advisory capability statement for SaaS, AI, healthcare, and commercial fractional CISO work.
-- `Capability-Statement-Federal.pdf`: one-page capability statement for primes and public-sector buyers.
+- `Capability-Statement.pdf`: December 19, 2026 unified one-page capability statement covering the five core advisory services, company data, and federal, enterprise, and subcontracting support.
+- `Capability-Statement-Federal.pdf`: the same December 19, 2026 unified one-page capability statement, kept at this path for `/federal/` and related links.
 
 No external fonts, analytics SDKs, image services, or script libraries are loaded.
