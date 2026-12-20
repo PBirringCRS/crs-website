@@ -61,5 +61,5 @@ Do not send protected health information, credentials, or incident artifacts by 
 
 ## Documents
 
-- [Capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement.pdf): Commercial advisory capability statement.
-- [Federal capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement-Federal.pdf): Capability statement for primes and public-sector buyers.
+- [Capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement.pdf): December 19, 2026 unified one-page capability statement covering the five core advisory services, company data, and federal, enterprise, and subcontracting support.
+- [Federal capability statement (PDF)](https://copperridgesecurity.com/assets/Capability-Statement-Federal.pdf): The same December 19, 2026 unified one-page capability statement, for primes and public-sector buyers.
