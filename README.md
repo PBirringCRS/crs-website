@@ -29,8 +29,8 @@ Open `http://localhost:8000/`. Opening `index.html` as a file is not a supported
 - `/privacy/`: Website and contact privacy, including the same no-PHI notice.
 - `/llms.txt`: Plain-Markdown directory for AI search and LLM crawlers. A file at the site root, not an HTML page. It summarizes the firm, services, geography, exclusions, public contact details, and canonical page links.
 - `/404.html`: Not-found page. `noindex`, and no canonical URL.
-- `/assets/Capability-Statement.pdf`: December 19, 2026 unified one-page capability statement covering the five core advisory services, company data, and federal, enterprise, and subcontracting support.
-- `/assets/Capability-Statement-Federal.pdf`: The same December 19, 2026 unified one-page capability statement, linked from `/federal/`.
+- `/assets/Capability-Statement.pdf`: December 22, 2026 unified one-page capability statement covering the five core advisory services, company data, and federal, enterprise, and subcontracting support.
+- `/assets/Capability-Statement-Federal.pdf`: The same December 22, 2026 unified one-page capability statement, linked from `/federal/`.
 
 `/past-performance` and `/past-performance/*` redirect to `/approach/` with HTTP 301 in `staticwebapp.config.json`.
 
